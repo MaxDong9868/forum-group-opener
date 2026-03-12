@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "98堂帖子批量打开",
+  "version": "1.0",
+  "description": "按发帖时间分组批量打开论坛帖子",
+  "permissions": [
+    "activeTab", 
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://dmn12.vip/*",
+    "https://www.sehuatang.net/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dmn12.vip/forum-*.html",
+        "https://www.sehuatang.net/forum-*.html"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
